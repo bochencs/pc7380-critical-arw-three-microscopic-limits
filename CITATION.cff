@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+title: "PC-7380: Equality of Three Microscopic Limits of Critical Activated Random Walk"
+message: "If you use this work, please cite it using the metadata below."
+type: software
+authors:
+  - family-names: Chen
+    given-names: Bo
+    affiliation: "University of Hong Kong"
+date-released: "2026-12-26"
+license: CC-BY-4.0
